@@ -1,4 +1,4 @@
-# ₿ CryptoVerse
+# ₿ CryptoVerse 
 
 A modern and responsive cryptocurrency website built with **HTML5**, **CSS3**, and **Bootstrap 5**.  
 Designed to showcase clean UI, responsive layout, and structured frontend development.
